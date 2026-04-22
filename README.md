@@ -1,0 +1,1 @@
+# git-clone-https-github.com-jonathanengalla-scope-kitchen.git-zcope-ai
